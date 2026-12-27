@@ -1,4 +1,4 @@
-# GestureAssist - Computer Vision Gesture Control System 🎮🖐️
+# Gesture Analyst - Computer Vision Gesture Control System 🎮🖐️
 
 A general-purpose, real-time gesture-controlled computer interaction system powered by Computer Vision and AI. Use simple, natural hand gestures in front of your laptop webcam to control your operating system mouse, multimedia playback, volume, window management, application switching, and presentations hands-free.
 
